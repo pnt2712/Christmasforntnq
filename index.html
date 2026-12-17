@@ -1,1 +1,210 @@
 
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merry Christmas Như Quỳnh ❤️</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Georgia,serif;
+  color:white;
+  background:radial-gradient(ellipse at top,#183b60,#071426 65%,#030914);
+  min-height:100vh;
+  overflow-x:hidden;
+  text-align:center;
+}
+section{
+  min-height:100vh;
+  padding:65px 20px;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+}
+section.active{display:flex}
+h1{font-size:clamp(35px,8vw,58px);color:#f5e9c9}
+h2{color:#f6e8c7}
+p{line-height:1.9;font-size:17px}
+button{
+  border:1px solid #e7d4a7;
+  background:#173755;
+  color:white;
+  padding:13px 25px;
+  border-radius:30px;
+  font-size:16px;
+  margin:12px;
+  cursor:pointer;
+}
+button:hover{background:#315b7e}
+.card{
+  max-width:650px;
+  width:100%;
+  padding:30px 23px;
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:18px;
+  box-shadow:0 0 30px #102b48;
+}
+.heart{color:#ffb8c7}
+.snow{
+  position:fixed;
+  top:-15px;
+  color:white;
+  pointer-events:none;
+  z-index:5;
+  animation:fall linear infinite;
+}
+@keyframes fall{
+  to{transform:translateY(110vh) rotate(360deg)}
+}
+.envelope{
+  font-size:100px;
+  cursor:pointer;
+  animation:float 2s infinite ease-in-out;
+}
+@keyframes float{
+  50%{transform:translateY(-12px)}
+}
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+  width:100%;
+  max-width:600px;
+}
+.photo{
+  height:190px;
+  border:2px solid #d8c69e;
+  border-radius:12px;
+  overflow:hidden;
+  background:#173755;
+}
+.photo img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.tree{font-size:90px;margin:15px}
+.signature{color:#f2dba9;font-style:italic}
+</style>
+</head>
+
+<body>
+
+<section id="home" class="active">
+  <div class="tree">🎄</div>
+  <p>❤️ MÓN QUÀ NHỎ ❤️</p>
+  <h1>🎄 Merry Christmas 🎄</h1>
+  <p>Một món quà nhỏ dành riêng cho Như Quỳnh...</p>
+  <button onclick="showPage('wish')">Bắt đầu hành trình ✨</button>
+</section>
+
+<section id="wish">
+  <div class="card">
+    <h1>Merry Christmas</h1>
+    <h2>Gửi Như Quỳnh ❤️</h2>
+    <p>
+      Chúc em có một mùa Giáng Sinh an lành,
+      hạnh phúc và tràn ngập tiếng cười.
+      Mong rằng những điều tốt đẹp nhất
+      sẽ luôn đến với em.
+    </p>
+    <p class="heart">❤️ ❄️ ❤️</p>
+    <button onclick="showPage('letter')">Tiếp tục ✨</button>
+    <button onclick="showPage('home')">← Quay lại</button>
+  </div>
+</section>
+
+<section id="letter">
+  <div class="card">
+    <h2>💌 Một bức thư dành riêng cho em</h2>
+    <div class="envelope" onclick="openLetter()">💌</div>
+    <p id="letterHint">Bấm vào phong bì để mở thư nhé!</p>
+
+    <div id="letterContent" style="display:none;text-align:left">
+      <h2>Gửi Như Quỳnh,</h2>
+      <p>Merry Christmas, cô gái đặc biệt của anh!</p>
+
+      <p>Một mùa Giáng Sinh thật đặc biệt với anh, anh muốn dành một món quà nhỏ này cho em. Có thể nó không phải món quà lớn nhất, nhưng anh đã dành rất nhiều tâm huyết để tạo nên nó, bởi vì người nhận là em.</p>
+
+      <p>Cảm ơn em vì đã xuất hiện trong cuộc sống của anh, vì những khoảnh khắc vui vẻ, những lần quan tâm và cả những điều nhỏ bé mà đôi khi anh chưa kịp nói lời cảm ơn.</p>
+
+      <p>Anh mong rằng mùa đông này em sẽ luôn ấm áp, luôn vui vẻ và có thật nhiều điều hạnh phúc. Mong rằng dù cuộc sống có bận rộn đến đâu, chúng mình vẫn sẽ dành cho nhau sự quan tâm, thấu hiểu và yêu thương.</p>
+
+      <p>Anh không mong điều gì quá lớn lao, chỉ mong chúng mình có thể cùng nhau tạo thêm thật nhiều kỷ niệm đẹp.</p>
+
+      <p>Merry Christmas, Phạm Thị Như Quỳnh.</p>
+      <p>Anh yêu em. ❤️</p>
+
+      <p class="signature" style="text-align:right">
+        From: any cute dthw của nqyn
+      </p>
+    </div>
+
+    <button onclick="showPage('gallery')">Tiếp tục ✨</button>
+    <button onclick="showPage('wish')">← Quay lại thiệp</button>
+  </div>
+</section>
+
+<section id="gallery">
+  <h1>📸 Our Memories</h1>
+  <h2>Những khoảnh khắc được lưu giữ...</h2>
+  <p>Những kỷ niệm nhỏ nhưng thật đáng nhớ ❤️</p>
+
+  <div class="gallery">
+    <div class="photo"><img src="anh1.jpg" alt="Kỷ niệm 1"></div>
+    <div class="photo"><img src="anh2.jpg" alt="Kỷ niệm 2"></div>
+    <div class="photo"><img src="anh3.jpg" alt="Kỷ niệm 3"></div>
+    <div class="photo"><img src="anh4.jpg" alt="Kỷ niệm 4"></div>
+    <div class="photo"><img src="anh5.jpg" alt="Kỷ niệm 5"></div>
+
+  </div>
+
+  <button onclick="showPage('ending')">🎆 Xem màn kết thúc 🎆</button>
+  <button onclick="showPage('letter')">← Quay lại thư</button>
+</section>
+
+<section id="ending">
+  <div class="tree">🎄</div>
+  <h1>🎆 Merry Christmas 🎆</h1>
+  <h2>WISH YOU A MAGICAL CHRISTMAS ❤️</h2>
+  <p>Chúc Như Quỳnh luôn vui vẻ và hạnh phúc!</p>
+  <p class="heart">❤️ ❤️ ❤️</p>
+  <button onclick="showPage('home')">↻ Xem lại từ đầu</button>
+</section>
+
+<script>
+function showPage(id){
+  document.querySelectorAll("section").forEach(s=>{
+    s.classList.remove("active");
+  });
+  document.getElementById(id).classList.add("active");
+  window.scrollTo(0,0);
+}
+
+function openLetter(){
+  document.getElementById("letterContent").style.display="block";
+  document.getElementById("letterHint").style.display="none";
+  document.querySelector(".envelope").style.display="none";
+}
+
+function snow(){
+  const s=document.createElement("div");
+  s.className="snow";
+  s.textContent=["❄","❅","❆","✧"][Math.floor(Math.random()*4)];
+  s.style.left=Math.random()*100+"vw";
+  s.style.fontSize=(10+Math.random()*16)+"px";
+  s.style.animationDuration=(5+Math.random()*8)+"s";
+  document.body.appendChild(s);
+  setTimeout(()=>s.remove(),13000);
+}
+setInterval(snow,250);
+</script>
+
+</body>
+</html>
+
