@@ -68,24 +68,23 @@ button:hover{background:#315b7e}
 @keyframes float{
   50%{transform:translateY(-12px)}
 }
-.gallery{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:12px;
+
+.single-photo{
   width:100%;
-  max-width:600px;
-}
-.photo{
-  height:190px;
-  border:2px solid #d8c69e;
-  border-radius:12px;
+  max-width:500px;
+  margin:25px auto;
+  border:3px solid #d8c69e;
+  border-radius:16px;
   overflow:hidden;
-  background:#173755;
+  box-shadow:0 8px 28px #0007;
 }
-.photo img{
+
+.single-photo img{
+  display:block;
   width:100%;
-  height:100%;
-  object-fit:cover;
+  height:auto;
+}
+
 }
 .tree{font-size:90px;margin:15px}
 .signature{color:#f2dba9;font-style:italic}
@@ -150,27 +149,16 @@ button:hover{background:#315b7e}
 </section>
 
 
+
 <section id="gallery">
-  <h1>🎄 Merry Christmas 🎄</h1>
-  <h2>Những kỷ niệm của chúng mình ❤️</h2>
+  <h1>🎄 Our Memories 🎄</h1>
+  <h2>Những khoảnh khắc được lưu giữ...</h2>
+  <p>Những kỷ niệm nhỏ nhưng thật đáng nhớ ❤️</p>
 
-  <div class="christmas-scene">
-
-    <div class="tree-picture">
-      <img src="anh/DBD69D8C-4DFF-4A53-AF13-0465464FE00F.png"
-           alt="Cây thông Giáng Sinh">
-    </div>
-
-    <div class="memory-picture">
-      <div class="photo-string"></div>
-      <div class="photo-pin"></div>
-
-      <img src="anh/att.AdUZtliUXcm1eFGj2rhoRoCZ691IiQbrpBJ3Lx0mnTM.jpeg"
-           alt="Kỷ niệm của chúng mình">
-
-      <div class="photo-caption">Our memories ❤️</div>
-    </div>
-
+  <div class="single-photo">
+    <img
+      src="anh/80E687F0-AC6B-489B-AB7F-4C2203380DE8.png"
+      alt="Kỷ niệm Giáng Sinh">
   </div>
 
   <button onclick="showPage('ending')">
@@ -181,6 +169,7 @@ button:hover{background:#315b7e}
     ← Quay lại thư
   </button>
 </section>
+
 
 
 <section id="ending">
