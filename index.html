@@ -5,6 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Merry Christmas Như Quỳnh ❤️</title>
 
+.title-row{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  white-space:nowrap;
+  font-size:clamp(23px, 6vw, 42px);
+  line-height:1.2;
+}
+
+.title-row .emoji{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  font-size:0.8em;
+  line-height:1;
+  flex-shrink:0;
+}
+
 <style>
 *{box-sizing:border-box}
 body{
@@ -96,7 +115,11 @@ button:hover{background:#315b7e}
 <section id="home" class="active">
   <div class="tree">🎄</div>
   <p>❤️ MÓN QUÀ NHỎ ❤️</p>
-  <h1>🎄 Merry Christmas 🎄</h1>
+  <h1 class="title-row">
+  <span class="emoji">🎄</span>
+  <span>Merry Christmas</span>
+  <span class="emoji">🎄</span>
+</h1>
   <p>Một món quà nhỏ dành riêng cho Như Quỳnh...</p>
   <button onclick="showPage('wish')">Bắt đầu hành trình ✨</button>
 </section>
@@ -174,7 +197,11 @@ button:hover{background:#315b7e}
 
 <section id="ending">
   <div class="tree">🎄</div>
-  <h1>🎆 Merry Christmas 🎆</h1>
+  <h1 class="title-row">
+  <span class="emoji">🎆</span>
+  <span>Merry Christmas</span>
+  <span class="emoji">🎆</span>
+</h1>
   <h2>WISH YOU A MAGICAL CHRISTMAS ❤️</h2>
   <p>Chúc Như Quỳnh luôn vui vẻ và hạnh phúc!</p>
   <p class="heart">❤️ ❤️ ❤️</p>
